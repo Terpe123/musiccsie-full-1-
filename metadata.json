@@ -1,0 +1,8 @@
+{
+  "name": "小小指揮家 Maestro Lite",
+  "description": "經典古典名曲節奏指揮遊戲，跟著音符節奏與方向揮動指揮棒，帶領交響樂團演奏歡樂頌、弦樂小夜曲、卡農等名曲！",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
